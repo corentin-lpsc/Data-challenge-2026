@@ -1,5 +1,2 @@
 # Data-challenge-2026
-Prédiction de Survie Globale de patients atteints de Leucémie Myéloïde par QRT
-
-
-##TODO : elever commentaires ?
+Prediction of Overall Survival in Patients with Myeloid Leukemia by QRT
